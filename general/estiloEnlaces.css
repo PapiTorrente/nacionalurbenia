@@ -13,18 +13,6 @@
 }
 
 /* PARTE DE LOS BOTONES */
-.documento {
-    background-color: #ffffff;
-}
-
-.documento:hover {
-    background-color: #ededed;
-}
-
-.documento a {
-    color: #000000;
-}
-
 .urbenia {
     background-color: #E4007C;
 }
@@ -37,15 +25,15 @@
     color: #ffffff;
 }
 
-.github {
+.generico {
     background-color: #000000;
 }
 
-.github:hover {
+.generico:hover {
     background-color: #3b3b3b;
 }
 
-.github a {
+.generico a {
     color: #ffffff;
 }
 

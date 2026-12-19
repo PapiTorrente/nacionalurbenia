@@ -10,15 +10,15 @@
     color: #ffffff;
 }
 
-.github {
+.generico {
     background-color: black;
 }
 
-.github:hover {
+.generico:hover {
     background-color: #3b3b3b;
 }
 
-.github a {
+.generico a {
     color: white;
 }
 
